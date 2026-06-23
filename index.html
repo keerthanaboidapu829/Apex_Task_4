@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Keerthana Boyidapu</h1>
+    <p>Web Developer | Python Developer | ML Enthusiast</p>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#todo">To-Do</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about" class="card">
+    <h2>About Me</h2>
+    <p>
+        I am a Final Year B.Tech student passionate about Web Development,
+        Python Programming and Machine Learning.
+    </p>
+</section>
+
+<section id="projects" class="card">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Student Placement Prediction System</h3>
+        <p>Machine Learning based placement prediction project.</p>
+    </div>
+
+    <div class="project">
+        <h3>To-Do List Application</h3>
+        <p>Stores tasks using Local Storage.</p>
+    </div>
+
+    <div class="project">
+        <h3>Product Filter Application</h3>
+        <p>Filter and sort products dynamically.</p>
+    </div>
+</section>
+
+<section id="todo" class="card">
+    <h2>To-Do List</h2>
+
+    <input type="text" id="taskInput" placeholder="Enter Task">
+    <button onclick="addTask()">Add Task</button>
+
+    <ul id="taskList"></ul>
+</section>
+
+<section id="products" class="card">
+    <h2>Product Filter & Sort</h2>
+
+    <select id="categoryFilter" onchange="filterProducts()">
+        <option value="All">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Fashion">Fashion</option>
+    </select>
+
+    <button onclick="sortProducts()">Sort By Rating</button>
+
+    <div id="productContainer" class="products"></div>
+</section>
+
+<section id="contact" class="card">
+    <h2>Contact</h2>
+    <p>Email: keerthana@example.com</p>
+    <p>Phone: +91 XXXXX XXXXX</p>
+    <p>LinkedIn: linkedin.com/in/keerthana</p>
+    <p>GitHub: github.com/keerthana</p>
+</section>
+
+<footer>
+    <p>© 2026 Keerthana Boyidapu</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
